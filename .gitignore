@@ -4,6 +4,7 @@ __pycache__/
 build/
 dist/
 wheels/
+ckpts/
 *.egg-info
 
 # Virtual environments
